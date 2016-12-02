@@ -1,6 +1,6 @@
 # Server TCP Frame Format
 
-This is the frame format sent to port 1235. The Payload can contain one or more CAN frames.
+This is the frame format sent to port 1235. The Payload field contains one or more CAN messages.
 
 
      0                   1                   2                   3   
@@ -17,9 +17,9 @@ This is the frame format sent to port 1235. The Payload can contain one or more 
     +-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+-+
 
 
-# CAN Message over TCP Frame
+# CAN Message over TCP
 
-This is a CAN frame format used on application to Ampio Server TCP communication.
+This is a CAN message format used on application to Ampio Server TCP communication. This message is encapsulated with Server TCP frame.
 
      0                   1                   2                   3   
      0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 2 3 4 5 6 7 8 9 0 1 
@@ -36,7 +36,9 @@ This is a CAN frame format used on application to Ampio Server TCP communication
 The MAC is in little-endian format (the least significant byte comes first).
 
 
-# CAN Message over USB/Serial using Ampio MPRG-1
+# CAN Message over USB/Serial
+
+This is a CAN message format used with Ampio MPRG-1 Interface.
 
 
      0                   1                   2                   3   
